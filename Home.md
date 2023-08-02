@@ -1,1 +1,3 @@
-Welcome to the amministrazione-trasparente wiki!
+Software completo per la gestione della sezione Amministrazione Trasparente ai sensi del D.lgs. n. 33 del 14/03/2013 e successive integrazioni, riguardante il riordino della disciplina degli obblighi di pubblicità, trasparenza e diffusione di informazioni da parte delle pubbliche amministrazioni, in attuazione dell’art. 1, comma 35, della legge n. 190/2012.
+
+https://it.wordpress.org/plugins/amministrazione-trasparente/
