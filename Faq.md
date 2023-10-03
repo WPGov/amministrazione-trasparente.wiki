@@ -31,7 +31,10 @@ A partire dalla versione 3.2 di Amministrazione Trasparente, il plugin mostra au
 La gerarchia ideale per le briciole di pane in Amministrazione Trasparente potrebbe essere del tipo **Home > Amministrazione Trasparente** (pagina) ** > Sottosezione** (archivio) **> NomeVoce** (articolo singolo).
 Data la diversa natura delle varie parti delle briciole di pane, è necessario procedere ad un’accurata messa a punto del plugin Breadcrumb NavXT che supporta questo tipo di configurazioni.
 Per effettaure queste modifiche, accedere al back-end di WordPress e cliccare su Impostazioni -> Breadcrumb NavXT -> Tipi di post.
-Tutte le opzioni da cambiare sono raccolte in [questa guida](http://supporto.marcomilesi.ml/2014/breadcrumb-navxt-e-le-briciole-di-pane/).
+
+Di seguito un esempio di configurazione del plugin BreadcrumbNavXT
+
+![breadcrumb_config-1024x497](https://github.com/WPGov/amministrazione-trasparente/assets/3340185/982805df-1be6-4de1-8b69-cb8a146773da)
 
 ## Problemi comuni
 
