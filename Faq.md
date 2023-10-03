@@ -22,6 +22,8 @@ Viene inoltre garantita compatibilità e perfetta coerenza grafica con i seguent
 
 - Pasw2013
 - Pasw2015
+- Design Comuni Italia (aka modello PNRR)
+- Design Scuole Italia (aka modello PNRR)
 
 ### Breadcrumb NavXT
 A partire dalla versione 3.2 di Amministrazione Trasparente, il plugin mostra automaticamente le briciole di pane per Pasw2013 e Pasw2015. Chi non usa uno di questi temi può comunque installare il plugin Breadcrumb NavXT configurandolo manualmente o ricorrere a soluzioni differenti (il risultato gerarchico potrebbe differire).
