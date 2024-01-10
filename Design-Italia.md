@@ -10,6 +10,10 @@ Alcune ottimizzazioni sono in corso.
 
 Con il rilascio di Amministrazione Trasparente v.8.2 sono state introdotte numerose migliorie di compatibilità con il template WordPress "Design Comuni Italia".
 
-La nuova funzionalità è attualmente in fase di test esteso e può essere attivata da "Trasparenza > Impostazioni"
+In particolare sono disponibili template appositi direttamente gestiti e aggiornati all'interno del plugin. La nuova funzionalità è attualmente in fase di test esteso e può essere attivata da "Trasparenza > Impostazioni"
 
 ![image](https://github.com/WPGov/amministrazione-trasparente/assets/3340185/86d2a31d-fb2c-47de-aea8-e2b3e9c1cdc9)
+
+Esempio visualizzazione sezione:
+![image](https://github.com/WPGov/amministrazione-trasparente/assets/3340185/bd7a4517-5a0d-4dab-8a2a-8e60efdd91a2)
+
