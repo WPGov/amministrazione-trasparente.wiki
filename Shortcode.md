@@ -1,31 +1,68 @@
 ## Lista delle sezioni
 
-Questo shortcode genera la lista delle sezioni previste dalla normativa e può essere inserito in una pagina.
+Questo shortcode consente di generare la lista delle sezioni richieste dalla normativa sulla trasparenza, facilmente inseribile in qualsiasi pagina WordPress.
 
-Si consiglia di creare una nuova pagina "Amministrazione Trasparente" con slug `/amministrazione-trasparente` e inserire lo shortcode.
+**Consigliato:**  
+Crea una pagina dedicata chiamata "Amministrazione Trasparente" con slug `/amministrazione-trasparente` e inserisci lo shortcode.  
+Per garantire la massima trasparenza e la conformità ai controlli automatici, aggiungi un link diretto a questa pagina dalla homepage del sito.
 
-Ai fini della trasparenza e per la convalida da parte di comuni bot di compliance screening, si consiglia di inserire un link diretto dalla homepage.
+### Shortcode classico
 
-`[at-sezioni col="2" bar="2" con="1"]`
+```
+[at-sezioni col="2" bar="2" con="1"]
+```
 
-| Parametro | Valori ammissibili |Default |Note |
-|-----------|-----------|-----------|-----------|
-|col|1-2-3|1|Numero di colonne|
-|bar|0-1-2|0|0 = non visualizzare la barra superiore.<br></br>1 = visualizza la barra con ricerca e link archivio<br></br>2 = visualizza la barra con ricerca, link archivio e descrizione |
-|con|0-1|0|0 = non visualizzare il contatore di voci/sezione<br></br>1 = visualizza il contatore di voci/sezione|
+| Parametro | Valori ammissibili | Default | Descrizione |
+|-----------|--------------------|---------|-------------|
+| col       | 1, 2, 3            | 1       | Numero di colonne della griglia |
+| bar       | 0, 1, 2            | 0       | 0 = nessuna barra superiore<br>1 = barra con ricerca e link archivio<br>2 = barra con ricerca, link archivio e descrizione |
+| con       | 0, 1               | 0       | 0 = non mostrare il contatore di voci per sezione<br>1 = mostra il contatore di voci per sezione |
 
-## Altri shortcode
+---
 
-| Shortcode | Note |
-|-----------|-----------|
-|`[at-desc]`|Mostra la descrizione di Amministrazione Trasparente.|
-|`[at-search]`|Mostra un box orizzontale per la ricerca in A.T., con filtro per tipologia|
-|`[at-head]`|Mostra un sommario delle voci cliccabili. Da usare nella stessa pagina di [at-list] o [at-table]|
-|`[at-list]`|Visualizza una lista di tutte le voci/sottovoci(**deprecato**)|
-|`[at-table]`|Visualizza una lista delle sezioni in 2 colonne (**deprecato**)|
+## Nuovo shortcode Gutenberg
 
-## Utilizzo nel template
+Per una maggiore flessibilità e compatibilità con il blocco Gutenberg, puoi utilizzare il nuovo shortcode:
 
-Tutti gli shortcode possono essere utilizzati all'interno di template php o integrazioni custom, tramite l'utilizzo della seguente chiamata:
+```
+[amministrazione-trasparente col="2" group_heading_level="h3" show_opacity="0" expandable_navigation="0" anchor=""]
+```
 
-`<?php echo do_shortcode('[at-list]') ?>`
+| Parametro                | Valori ammissibili         | Default | Descrizione |
+|--------------------------|---------------------------|---------|-------------|
+| col                      | 1, 2, 3                   | 2       | Numero di colonne della griglia |
+| group_heading_level      | h1, h2, h3, h4, h5, h6    | h3      | Livello del titolo dei gruppi/sezioni |
+| show_opacity             | 0, 1                      | 0       | 1 = opacizza le voci senza contenuto |
+| expandable_navigation    | 0, 1                      | 0       | 1 = abilita la navigazione espandibile |
+| anchor                   | testo libero              |         | Anchor HTML personalizzato |
+| class                    | testo libero              |         | Classe CSS aggiuntiva |
+| style                    | es. "minimal"             |         | Stile CSS personalizzato |
+
+**Esempio d’uso:**
+```
+[amministrazione-trasparente col="3" group_heading_level="h2" show_opacity="1" expandable_navigation="1"]
+```
+
+---
+
+## Altri shortcode disponibili
+
+| Shortcode         | Descrizione                                                                 |
+|-------------------|-----------------------------------------------------------------------------|
+| `[at-desc]`       | Visualizza la descrizione generale di Amministrazione Trasparente.          |
+| `[at-search]`     | Mostra una barra di ricerca orizzontale con filtro per tipologia.           |
+| `[at-head]`       | Visualizza un sommario delle voci cliccabili (da usare con `[at-list]` o `[at-table]`). |
+| `[at-list]`       | Elenca tutte le voci e sottovoci (obsoleto, usare solo se necessario).      |
+| `[at-table]`      | Mostra la lista delle sezioni in due colonne (obsoleto).                    |
+
+---
+
+## Utilizzo negli sviluppi personalizzati
+
+Tutti gli shortcode possono essere richiamati anche all’interno di template PHP o in integrazioni personalizzate tramite la funzione:
+
+```php
+<?php echo do_shortcode('[at-list]'); ?>
+```
+
+Sostituisci `[at-list]` con qualsiasi altro shortcode desiderato.
